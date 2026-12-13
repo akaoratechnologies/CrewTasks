@@ -11,7 +11,7 @@ A product of Akaora Technologies. Responsive static single-page marketing websit
 
 ## Social sharing and SEO
 - Canonical and Open Graph URL: https://crewtasks.akaoratechnologies.in/
-- Share image: https://crewtasks.akaoratechnologies.in/assets/whatsapp-preview-v1.jpg
+- Share image: https://crewtasks.akaoratechnologies.in/assets/whatsapp-preview-v2.jpg
 - The 1200 x 630 JPEG is linked in static HTML metadata, including Open Graph and Twitter Card tags. It is publicly accessible after deployment and requires no JavaScript.
 - `robots.txt` permits crawling; `sitemap.xml` lists the canonical homepage. The SPA uses hash routing, so fragment-only pages are not included as distinct sitemap URLs.
 - Once deployed, open the HTTPS image URL directly and share the root website URL in WhatsApp. WhatsApp may cache previous previews; live preview generation is controlled by WhatsApp and cannot be guaranteed by source code. A temporary query string such as `?v=2` may help request a fresh URL preview.
@@ -28,7 +28,7 @@ Local, browser-persisted interactions for sample missions, XP, notes, equal expe
 - Each main page is mounted once and cached. Demo tabs update only the demo panel; same-tab actions reconcile existing DOM elements rather than rebuilding the page.
 - Screenshot navigation updates images and labels in place. Tab and gallery changes do not force the scroll position back to the top.
 - Sample tasks, habits, notes, split values, water log, suit selection and timer state persist in browser-local storage when available. No cloud synchronization is added.
-- CSS and app.js references include a new version query to avoid stale cached files. Existing theme, assets, CNAME, SEO and sharing thumbnail are preserved.
+- CSS and app.js references include a new version query to avoid stale cached files. Existing theme, assets, CNAME and SPA behavior are preserved. The sharing thumbnail is updated to a dedicated 1200 x 630 JPEG with a versioned filename.
 
 ## Verification
 JavaScript syntax, source/asset integrity and ZIP integrity checked. Isolated Chromium fixture tests verified same-document navigation with zero document requests, retained page and demo-control elements, Back/Forward, screenshot switching, task completion, notes, water log, calculator and timer across tabs. A fresh fixture with simulated localStorage verified state restoration. Seven routes tested at 390, 768 and 1440px with one active page and no horizontal overflow or JavaScript errors. Direct localhost navigation was blocked by browser policy, so actual origin storage behavior, deployed network requests, and live GitHub Pages/WhatsApp behavior remain unverified. Official release links remain configurable.
